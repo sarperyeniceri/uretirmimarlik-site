@@ -3,10 +3,11 @@
   --pad:clamp(16px,5vw,56px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
+html{scroll-padding-top:64px}
 body{background:var(--kum);color:var(--ant);font:400 16px/1.65 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
+html{scroll-behavior:smooth}
 .wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
 h1,h2,h3{font-weight:300;letter-spacing:.18em;text-transform:uppercase}
 h2{font-size:13px;letter-spacing:.32em;color:var(--terra);font-weight:500;margin-bottom:28px}
@@ -93,5 +94,5 @@ dialog::backdrop{background:rgba(20,16,12,.6)}
 .g-head{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;background:var(--kum);
   font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;border-bottom:1px solid rgba(31,31,31,.08)}
 .g-head button{all:unset;cursor:pointer;font-size:12px;letter-spacing:.18em;color:var(--terra)}
-#g-body{height:calc(100dvh - 50px);overflow-y:auto;padding:16px;display:grid;gap:16px}
+#g-body{height:calc(100dvh - 50px);overflow-y:auto;padding:16px;display:grid;gap:16px;align-content:start}
 #g-body img{width:100%;height:auto}
